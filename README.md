@@ -4,7 +4,7 @@
 
 <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500"/>
 
-### 💫 Computer Science Student | University of Sharjah | Future Tech Innovator
+### 💫 Computer Science Graduate | University of Sharjah | Future Tech Innovator
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+%F0%9F%92%BB;Machine+Learning+Enthusiast+%F0%9F%A4%96;Competitive+Programmer+%F0%9F%8F%86;Problem+Solver+%F0%9F%A7%A9;Innovation+Seeker+%F0%9F%9A%80" alt="Typing SVG" />
 
